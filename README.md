@@ -44,6 +44,7 @@ import { PerchanceBot } from "./node-perchance-unofficial-api";
 
 const run = async () => {
   const bot = new PerchanceBot({ headless: false, debug: true });
+  await bot.init();
 
   try {
     const images = await bot.generateImage({
